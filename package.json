@@ -1,0 +1,12 @@
+{
+  "name": "abadebot",
+  "version": "1.0.0",
+  "description": "Bot de IA para Kick",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
